@@ -25,7 +25,7 @@ public class Main extends Application {
                 Objects.requireNonNull(getClass().getResource("/css/styles.css")).toExternalForm()
         );
 
-        stage.setTitle("MyNotes - Personal Knowledge Base");
+        stage.setTitle("Noterite");
         stage.setMinWidth(900);
         stage.setMinHeight(600);
         stage.setScene(scene);
